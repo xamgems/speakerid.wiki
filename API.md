@@ -12,3 +12,7 @@ successfully entered into the database.
 * **Params**:
 * **Returns**: A list of (`string` name, `string` user_id) pairs.
 * **URI**: */get_speakers*
+
+predict(wav) -> [(id, vote_count),, ...]
+
+learn_speaker(wav, id) ->
