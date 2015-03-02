@@ -13,6 +13,14 @@ successfully entered into the database.
 * **Returns**: A list of (`string` name, `string` user_id) pairs.
 * **URI**: */get_speakers*
 
-predict(wav) -> [(id, vote_count),, ...]
+## learn_speaker
+* **Method**: `POST`
+* **Params**: `string` id, `file` wav_sample
+* **Returns**:
+* **URI**: */learn_speaker*
 
-learn_speaker(wav, id) ->
+## predict
+* **Method**: `POST`
+* **Params**: `file` wav_sample
+* **Returns**: A list of (`string` id, `int` vote_count) pairs.
+* **URI**: */predict*
